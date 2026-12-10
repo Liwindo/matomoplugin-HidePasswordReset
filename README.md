@@ -8,9 +8,12 @@ This plugin was created to prevent user confusion when using a central identity 
 new in Version 5.0:
 if the replacement login message contains "https://", the URL is automatically converted to a link
 
+new in Version 6.0:
+compatible with Matomo 5 and Matomo 6 (for Matomo 4 use the `4.x-dev` branch)
 
 ## License
 GPL v3 / fair use
 
 ## Support
-Please [report any issues](https://github.com/jbrule/matomoplugin-HidePasswordReset/issues). Pull requests welcome.
+This is a fork of [jbrule/matomoplugin-HidePasswordReset](https://github.com/jbrule/matomoplugin-HidePasswordReset), maintained for Matomo 6.
+Please [report any issues](https://github.com/Liwindo/matomoplugin-HidePasswordReset/issues). Pull requests welcome.
