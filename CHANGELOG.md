@@ -8,3 +8,4 @@
 - 4.3.3 Matomo 4 compatibility (just modified plugin.json)
 - 5.4.0 Added Translation filter to remove Login_LostYourPassword that is presented in Matomo version >=5.4.0
 - 6.0.0 Matomo 6 compatibility (requires Matomo >=5.0.0,<7.0.0). Uses `Piwik\DI` instead of the deprecated `DI` functions, hides the now empty "Lost your password?" link via stylesheet so it is no longer focusable, links in the login message open with `rel="noopener noreferrer"`
+- 6.0.1 Requires Matomo >=6.0.0-b1,<7.0.0-b1 only, as the Matomo Marketplace does not accept one release for Matomo 5 and 6. No code changes
